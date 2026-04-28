@@ -1,0 +1,19 @@
+# OS Generated Files
+.DS_Store
+Thumbs.db
+
+# Security & Configuration
+src/config.php
+
+# Composer Dependencies
+vendor/
+
+# User Uploads
+uploads/*
+!uploads/.gitkeep
+uploads/covers/*
+!uploads/covers/.gitkeep
+
+alan_turny.jpg
+bill_ny.jpg
+leonardo-da-viny.jpg
